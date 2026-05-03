@@ -15,4 +15,6 @@
 - [Resume](RESUME)
 - [Services](SERVICES)
 - [Setup Plan](SETUP_PLAN)
+- [media-server-maintenance](docs-media-server-maintenance)
 - [Token Efficiency](docs-token-efficiency)
+- [wiki-sync](docs-wiki-sync)
