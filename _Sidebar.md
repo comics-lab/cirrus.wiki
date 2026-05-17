@@ -15,6 +15,7 @@
 - [Resume](RESUME)
 - [Services](SERVICES)
 - [Setup Plan](SETUP_PLAN)
+- [intake-to-mylar-workflow](docs-intake-to-mylar-workflow)
 - [media-server-maintenance](docs-media-server-maintenance)
 - [Token Efficiency](docs-token-efficiency)
 - [wiki-sync](docs-wiki-sync)
