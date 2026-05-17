@@ -18,5 +18,6 @@
 - [cbl-readinglists-cache](docs-cbl-readinglists-cache)
 - [intake-to-mylar-workflow](docs-intake-to-mylar-workflow)
 - [media-server-maintenance](docs-media-server-maintenance)
+- [prepass-normalization](docs-prepass-normalization)
 - [Token Efficiency](docs-token-efficiency)
 - [wiki-sync](docs-wiki-sync)
