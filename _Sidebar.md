@@ -15,6 +15,7 @@
 - [Resume](RESUME)
 - [Services](SERVICES)
 - [Setup Plan](SETUP_PLAN)
+- [btrfs-swapfile](docs-btrfs-swapfile)
 - [cbl-readinglists-cache](docs-cbl-readinglists-cache)
 - [intake-to-mylar-workflow](docs-intake-to-mylar-workflow)
 - [media-server-maintenance](docs-media-server-maintenance)
