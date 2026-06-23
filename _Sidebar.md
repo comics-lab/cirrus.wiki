@@ -17,6 +17,7 @@
 - [Setup Plan](SETUP_PLAN)
 - [btrfs-swapfile](docs-btrfs-swapfile)
 - [cbl-readinglists-cache](docs-cbl-readinglists-cache)
+- [intake-flow-diagram](docs-intake-flow-diagram)
 - [intake-to-mylar-workflow](docs-intake-to-mylar-workflow)
 - [media-server-maintenance](docs-media-server-maintenance)
 - [prepass-normalization](docs-prepass-normalization)
