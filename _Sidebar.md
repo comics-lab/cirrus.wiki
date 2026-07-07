@@ -20,6 +20,8 @@
 - [intake-flow-diagram](docs-intake-flow-diagram)
 - [intake-to-mylar-workflow](docs-intake-to-mylar-workflow)
 - [media-server-maintenance](docs-media-server-maintenance)
+- [pipeline-v2-notes](docs-pipeline-v2-notes)
 - [prepass-normalization](docs-prepass-normalization)
 - [Token Efficiency](docs-token-efficiency)
+- [transfer-load](docs-transfer-load)
 - [wiki-sync](docs-wiki-sync)
