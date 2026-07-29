@@ -36,4 +36,5 @@
 - [prepass-normalization](docs-prepass-normalization)
 - [Token Efficiency](docs-token-efficiency)
 - [transfer-load](docs-transfer-load)
+- [transmission-install](docs-transmission-install)
 - [wiki-sync](docs-wiki-sync)
