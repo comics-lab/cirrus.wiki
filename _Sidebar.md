@@ -20,7 +20,7 @@
 - [Mylar Handoff Agent](docs-Agent_Contracts-Mylar_Handoff_Agent)
 - [Agent Registry](docs-Agent_Registry)
 - [Director Routing Matrix](docs-Director_Routing_Matrix)
-- [agent-skill-contract-inventory](docs-agent-skill-contract-inventory)
+- [Agentic System Reference](docs-agent-skill-contract-inventory)
 - [btrfs-swapfile](docs-btrfs-swapfile)
 - [cbl-cache-ambiguous-comicvine-ids](docs-cbl-cache-ambiguous-comicvine-ids)
 - [cbl-cache-collection-analysis](docs-cbl-cache-collection-analysis)
